@@ -67,3 +67,46 @@
 * Описываемый объект: Типовая модель данных для последующей миграции в SQL
 * Диаграмма UML Class:<br>
 ![](https://github.com/WonderTruffle/Klychkov.github.io/blob/master/%D0%91%D0%B5%D0%B7%D1%8B%D0%BC%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9%D0%B9.png)
+
+### Лабораторная №7.
+## Описание структуры объекта в формате UML (Sequence)
+* Описываемые процессы и потоки данных: A0
+* Диаграмма UML Sequence:<br>
+![](http://www.plantuml.com/plantuml/png/bLHHRjD04FtVKym5k40_K6zYBOabB6exihTyDosbI215I4ZmWPHmWv34oc9YvmflRiICLYZ6x8SRAR7VwCsyDxEpkQwThTnjVcFgDrcni9NDAI-BSlQwAlEKN7MR6cDdhgm86snnv3lv_OcUx_a97gsH79VDieKj766D7WTUmlEIxz7WX6qY_9s0Ne4ylUGrGcabyYkHeCTUY_9xUVDaQyAFORwPMsTVsJebVCCHdJ2VfEHl_eIEFw99S13O1J0agoRsyjr9oYh1Ptmn9ju4lNWvKgKhbUlWWos-2tKqWeR6hdL2sLlhqh7tVw78J6b2jRyAFAigBqdfX3DwuJ_ezFwwyC9_XrvefuYJ2K9c0Ya-c_KqD_FqENu6vgEdTrEM2qCK6sg4hZQ_3y-9LtHHuqT3yRnumnjvFVA3EfUmBFB_In1nDew4pvM6UtxKN9tUPOP3UsanDnDR3JNNOKlHoBCLDbez3G4DMadg16afRwQsJV76SHuAZKyvKZhMHlmUXiqFfVa3clXz2uhn6tSjOvE_ipy0)
+
+## Описание состава в формате UML (Component)
+* Описываемые процессы и потоки данных: Структура взаимодействия компонентов модуля
+* Диаграмма UML Component:<br>
+![](http://www.plantuml.com/plantuml/png/bL5DIiOm5Dpd55dgedVum1juWL1gmA9vgMcwjuAwq8tWmeKWtg3q1olQdc7UZNn5nMw4Vej9PiXC9Z-xCgOXLkvSbMSv5Mb8dNQUV7OQlBCwXiegbNbNUB8KDLume-SQ8zTyXG6VQ0oUCQBZIpHy8snS-ryno4AxZ0PFUCCahbiq-E1xJ7p7rmQzoEbR_1-LjXcTe1My6ppWKQc3GtriBofRneKUUIARnToJKdzS9rkssdGndQmwDaT-J_WpwsJ_LzbPEf4_-W80)
+
+## Расчеты
+**1. Определение числовых показателей для поставленной цели моделирования:**
+
+Стандарт цели: определение автоматизируемых функций.
+
+
+
+**2. Определение числовых показателей для цели потенциального проекта автоматизации:**
+
+Одним из важных числовых показателей являются время и трудозатраты на выполнение процесса.
+
+**3. Расчет потенциального эффекта от автоматизации:**
+
+На процесс ручной миграции данных в среднем требуется 36 часов (обдумывание правил миграции, ввод данных, проверка результата миграции). В год среднее количество клиентов, обращающихся за услугой миграции данных, составляет около 34. Обычно на конечную процедуру миграции данных уходит 34 (клиентов) * 36 (часов) = 1224 часа. При использовании автоматической миграции данных среднее время процедуры миграции сокращается до 12 часов, т.е. в 3 раза. Значит общее время для всех клиентов в год сократиться на 816 часов. После внедрения процедур автоматизации миграция данных будет происходить гораздо быстрее гораздо быстрее > экономия составит около 91 рабочего дня.
+
+**4. Определение числовых показателей и расчет затрат на реализацию проекта автоматизации:**
+
+Расчет сложности разработки методом FPA IFPUG:<br>
+![]()
+
+Расчет трудозатрат на разработку «с нуля» методом COCOMO II:<br>
+![]()
+
+**5. План-факт сравнение для затрат на реализацию:**
+
+Исходя из расчетов п. 1-4 можно сформировать следующую таблицу:<br>
+![]()
+
+**6. Выводы**
+
+Исходя из результатов итоговой таблицы можно сделать вывод, что за счет использования автоматизированной процедуры миграции данных количество строк кода уменьшилось на 15%. За счет сокращения документации и объема испытаний, а также использования CASE, трудозатраты в человеко-часах были сокращены.
